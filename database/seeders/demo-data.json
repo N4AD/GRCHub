@@ -1,0 +1,1487 @@
+{
+  "version": 1,
+  "reports": [
+    {
+      "id": "GRC-2026-0001",
+      "title": "Email mencurigakan mengatasnamakan IT Support",
+      "description": "Saya menerima email yang meminta saya memasukkan kata sandi pada halaman di luar domain perusahaan. Email memakai nama IT Support dan menyebut pembaruan akun mendesak. Tautan belum saya buka.",
+      "category": "security",
+      "priority": "high",
+      "status": "new",
+      "reporter": {
+        "id": "usr-andi",
+        "name": "Andi Pratama",
+        "department": "Teknologi Informasi"
+      },
+      "assignedTo": "",
+      "createdAt": "2026-12-10T05:39:23.942Z",
+      "updatedAt": "2026-12-10T05:39:23.942Z",
+      "incidentDate": "2026-12-10",
+      "location": "Email perusahaan",
+      "dueDate": "",
+      "policyId": "pol-access",
+      "attachments": [
+        {
+          "id": "seed-file-0",
+          "name": "catatan-temuan.txt",
+          "type": "text/plain",
+          "size": 250,
+          "dataUrl": "data:text/plain;charset=utf-8,GRC%20HUB%20%E2%80%94%20BUKTI%20DEMO%0A%0ALaporan%3A%20GRC-2026-0001%0AJudul%3A%20Email%20mencurigakan%20mengatasnamakan%20IT%20Support%0A%0ACatatan%20pengamatan%20untuk%20demonstrasi.%20Seluruh%20data%20dalam%20berkas%20ini%20bersifat%20fiktif.%0A%0AIni%20adalah%20contoh%20bukti%2C%20bukan%20hasil%20pemeriksaan%20sistem%20nyata.%0A"
+        }
+      ],
+      "resolution": "",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-3950c2d6-8846-43f9-be53-f6bcf345627f",
+          "actor": "Andi Pratama",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0001 berhasil dikirim.",
+          "createdAt": "2026-12-10T05:39:23.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0002",
+      "title": "Dokumen evaluasi vendor belum lengkap",
+      "description": "Vendor layanan penggajian akan mulai digunakan, tetapi formulir penilaian keamanan dan bukti persetujuan pemilik data belum ada di folder pengadaan. Mohon ditinjau sebelum aktivasi.",
+      "category": "compliance",
+      "priority": "high",
+      "status": "review",
+      "reporter": {
+        "id": "usr-fajar",
+        "name": "Fajar Rahman",
+        "department": "Procurement"
+      },
+      "assignedTo": "usr-nadia",
+      "createdAt": "2026-12-09T05:04:23.942Z",
+      "updatedAt": "2026-12-09T11:14:23.942Z",
+      "incidentDate": "2026-12-09",
+      "location": "Proses onboarding vendor",
+      "dueDate": "2026-12-13",
+      "policyId": "pol-governance",
+      "attachments": [],
+      "resolution": "",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-33a2a32d-7c24-4f86-81d4-da8c0f37dbd6",
+          "actor": "Fajar Rahman",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0002 berhasil dikirim.",
+          "createdAt": "2026-12-09T05:04:23.942Z"
+        },
+        {
+          "id": "activity-5f32f714-6d55-4a43-9433-296ea8d51d9a",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-09T08:46:23.942Z"
+        },
+        {
+          "id": "activity-76314b97-626c-4830-bbca-357b73b7f9a1",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Nadia Putri ditugaskan. Tenggat: 2026-12-13.",
+          "createdAt": "2026-12-09T11:14:23.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0003",
+      "title": "Folder proyek dapat diakses melalui tautan publik",
+      "description": "Saat memeriksa dokumen proyek, saya menemukan folder berisi rancangan integrasi yang dapat dibuka tanpa akun perusahaan. Saya sudah meminta pemilik folder membatasi tautannya dan menunggu pemeriksaan akses.",
+      "category": "security",
+      "priority": "critical",
+      "status": "progress",
+      "reporter": {
+        "id": "usr-andi",
+        "name": "Andi Pratama",
+        "department": "Teknologi Informasi"
+      },
+      "assignedTo": "usr-raka",
+      "createdAt": "2026-12-07T04:29:23.942Z",
+      "updatedAt": "2026-12-09T00:26:23.942Z",
+      "incidentDate": "2026-12-07",
+      "location": "Drive / Project Aurora",
+      "dueDate": "2026-12-09",
+      "policyId": "pol-data",
+      "attachments": [
+        {
+          "id": "seed-file-2",
+          "name": "catatan-temuan.txt",
+          "type": "text/plain",
+          "size": 254,
+          "dataUrl": "data:text/plain;charset=utf-8,GRC%20HUB%20%E2%80%94%20BUKTI%20DEMO%0A%0ALaporan%3A%20GRC-2026-0003%0AJudul%3A%20Folder%20proyek%20dapat%20diakses%20melalui%20tautan%20publik%0A%0ACatatan%20pengamatan%20untuk%20demonstrasi.%20Seluruh%20data%20dalam%20berkas%20ini%20bersifat%20fiktif.%0A%0AIni%20adalah%20contoh%20bukti%2C%20bukan%20hasil%20pemeriksaan%20sistem%20nyata.%0A"
+        }
+      ],
+      "resolution": "",
+      "comments": [
+        {
+          "id": "comment-f01ddea8-f319-41d4-bd53-bde5d7c73140",
+          "author": "Nadia Putri",
+          "role": "grc",
+          "body": "Laporan sudah diteruskan kepada PIC. Perkembangan berikutnya akan dicatat pada laporan ini.",
+          "internal": false,
+          "createdAt": "2026-12-08T11:15:17.942Z"
+        },
+        {
+          "id": "comment-1491613b-0c98-4460-af73-870d6fdbdea9",
+          "author": "Nadia Putri",
+          "role": "grc",
+          "body": "Periksa riwayat akses bersama pemilik data sebelum menentukan cakupan paparan.",
+          "internal": true,
+          "createdAt": "2026-12-09T00:26:23.942Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "activity-128e69af-55d6-4ace-bd6e-e95dfe3febbc",
+          "actor": "Andi Pratama",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0003 berhasil dikirim.",
+          "createdAt": "2026-12-07T04:29:23.942Z"
+        },
+        {
+          "id": "activity-f6bf1b0b-7b78-4006-8511-1944dbfe8218",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-07T15:28:38.942Z"
+        },
+        {
+          "id": "activity-113eacde-bc74-4cfa-9f10-a417b91efbda",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-09.",
+          "createdAt": "2026-12-07T22:48:08.942Z"
+        },
+        {
+          "id": "activity-f65fe315-9474-49b1-8104-6575f4d815e7",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-08T09:47:23.942Z"
+        },
+        {
+          "id": "activity-bb2134c8-2393-403d-a554-82f0e760a1f3",
+          "actor": "Nadia Putri",
+          "action": "Komentar ditambahkan",
+          "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+          "createdAt": "2026-12-08T11:15:17.942Z"
+        },
+        {
+          "id": "activity-e16922ad-40ba-478f-b977-705f0cc84b63",
+          "actor": "Nadia Putri",
+          "action": "Catatan internal ditambahkan",
+          "detail": "Catatan khusus tim GRC dicatat.",
+          "createdAt": "2026-12-09T00:26:23.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0004",
+      "title": "Persetujuan pengadaan melewati pemilik anggaran",
+      "description": "Permintaan pembelian perangkat telah diproses, tetapi bukti persetujuan pemilik anggaran belum tercatat. Mohon periksa jejak persetujuan sebelum pesanan diteruskan ke vendor.",
+      "category": "governance",
+      "priority": "medium",
+      "status": "new",
+      "reporter": {
+        "id": "usr-maya",
+        "name": "Maya Sari",
+        "department": "Finance"
+      },
+      "assignedTo": "",
+      "createdAt": "2026-12-10T03:54:23.942Z",
+      "updatedAt": "2026-12-10T03:54:23.942Z",
+      "incidentDate": "2026-12-10",
+      "location": "Alur purchasing",
+      "dueDate": "",
+      "policyId": "pol-governance",
+      "attachments": [],
+      "resolution": "",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-7ad81cc4-bf90-4c19-a82c-b11074c1e595",
+          "actor": "Maya Sari",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0004 berhasil dikirim.",
+          "createdAt": "2026-12-10T03:54:23.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0005",
+      "title": "Label inventaris laptop pengganti belum terdaftar",
+      "description": "Laptop pengganti untuk tim support belum terlihat pada daftar inventaris yang saya akses. Nomor seri telah dikirim kepada tim IT, tetapi saya belum menemukan penanggung jawab dan catatan serah terimanya.",
+      "category": "compliance",
+      "priority": "medium",
+      "status": "waiting",
+      "reporter": {
+        "id": "usr-andi",
+        "name": "Andi Pratama",
+        "department": "Teknologi Informasi"
+      },
+      "assignedTo": "usr-bima",
+      "createdAt": "2026-12-06T03:19:23.942Z",
+      "updatedAt": "2026-12-08T19:17:38.942Z",
+      "incidentDate": "2026-12-06",
+      "location": "Ruang IT, lantai 3",
+      "dueDate": "2026-12-12",
+      "policyId": "pol-operations",
+      "attachments": [],
+      "resolution": "",
+      "comments": [
+        {
+          "id": "comment-00ca3143-0baf-48b4-b896-e0e492abafa6",
+          "author": "Nadia Putri",
+          "role": "grc",
+          "body": "Bisa tambahkan nomor seri dan tanggal serah terima perangkat? Informasi ini membantu tim IT mencocokkan inventaris.",
+          "internal": false,
+          "createdAt": "2026-12-08T19:17:38.942Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "activity-399f8f0b-98d7-4865-b8fc-1032ca116d59",
+          "actor": "Andi Pratama",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0005 berhasil dikirim.",
+          "createdAt": "2026-12-06T03:19:23.942Z"
+        },
+        {
+          "id": "activity-42e50c1c-6f36-4724-932f-cbf872f479c4",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-06T18:05:08.942Z"
+        },
+        {
+          "id": "activity-09c905c0-02da-4cc4-af97-1e8ff6520b86",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Bima Santoso ditugaskan. Tenggat: 2026-12-12.",
+          "createdAt": "2026-12-07T03:55:38.942Z"
+        },
+        {
+          "id": "activity-7b915ac6-410e-43e3-ad80-f9970ea8aa68",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-07T18:41:23.942Z"
+        },
+        {
+          "id": "activity-87ae916a-d549-4847-b607-cd00449b1689",
+          "actor": "Nadia Putri",
+          "action": "Informasi tambahan diminta",
+          "detail": "Menunggu konfirmasi dari pelapor.",
+          "createdAt": "2026-12-08T19:17:38.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0006",
+      "title": "Sinkronisasi data layanan mengalami antrean",
+      "description": "Antrean sinkronisasi layanan pelanggan tertunda lebih lama dari biasanya selama jam sibuk. Beberapa tiket menampilkan data lama sehingga tim perlu melakukan pengecekan manual.",
+      "category": "operational",
+      "priority": "high",
+      "status": "progress",
+      "reporter": {
+        "id": "usr-kevin",
+        "name": "Kevin Aditya",
+        "department": "Customer Success"
+      },
+      "assignedTo": "usr-bima",
+      "createdAt": "2026-12-08T02:44:23.942Z",
+      "updatedAt": "2026-12-09T00:09:35.942Z",
+      "incidentDate": "2026-12-08",
+      "location": "Customer portal",
+      "dueDate": "2026-12-11",
+      "policyId": "pol-operations",
+      "attachments": [],
+      "resolution": "",
+      "comments": [
+        {
+          "id": "comment-2b39607f-c9c1-460d-bb81-1d9a3cae8dd7",
+          "author": "Nadia Putri",
+          "role": "grc",
+          "body": "Laporan sudah diteruskan kepada PIC. Perkembangan berikutnya akan dicatat pada laporan ini.",
+          "internal": false,
+          "createdAt": "2026-12-09T00:09:35.942Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "activity-e2e6d74a-75cc-43cd-aa8e-86f12c5aec7e",
+          "actor": "Kevin Aditya",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0006 berhasil dikirim.",
+          "createdAt": "2026-12-08T02:44:23.942Z"
+        },
+        {
+          "id": "activity-43f49165-4567-41ef-8d31-aa55df7677d0",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-08T10:23:23.942Z"
+        },
+        {
+          "id": "activity-02e6bdc5-b8cc-4b07-8713-a3c9710a995f",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Bima Santoso ditugaskan. Tenggat: 2026-12-11.",
+          "createdAt": "2026-12-08T15:29:23.942Z"
+        },
+        {
+          "id": "activity-c126a5e3-835e-4752-a4dd-3a2ecd8cfb63",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-08T23:08:23.942Z"
+        },
+        {
+          "id": "activity-d82f23c5-37d8-496e-901e-10858a376955",
+          "actor": "Nadia Putri",
+          "action": "Komentar ditambahkan",
+          "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+          "createdAt": "2026-12-09T00:09:35.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0007",
+      "title": "Deklarasi konflik kepentingan perlu diperbarui",
+      "description": "Ada perubahan penanggung jawab evaluasi vendor pada proyek baru. Dokumen deklarasi untuk anggota evaluasi yang baru belum tersedia dalam berkas proyek, sehingga dibutuhkan peninjauan.",
+      "category": "governance",
+      "priority": "medium",
+      "status": "review",
+      "reporter": {
+        "id": "usr-lila",
+        "name": "Lila Prameswari",
+        "department": "Human Resources"
+      },
+      "assignedTo": "usr-sarah",
+      "createdAt": "2026-12-08T02:09:23.942Z",
+      "updatedAt": "2026-12-08T15:03:08.942Z",
+      "incidentDate": "2026-12-08",
+      "location": "Tim evaluasi vendor",
+      "dueDate": "2026-12-15",
+      "policyId": "pol-governance",
+      "attachments": [],
+      "resolution": "",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-1d4dc198-8ac0-489d-8ddc-b2e95e9e0507",
+          "actor": "Lila Prameswari",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0007 berhasil dikirim.",
+          "createdAt": "2026-12-08T02:09:23.942Z"
+        },
+        {
+          "id": "activity-1b6f7278-9ab7-4e26-ad61-6fada1c0835c",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-08T09:53:38.942Z"
+        },
+        {
+          "id": "activity-2452d36b-ef4f-4b47-94cd-311ec7a2d865",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Sarah Amelia ditugaskan. Tenggat: 2026-12-15.",
+          "createdAt": "2026-12-08T15:03:08.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0008",
+      "title": "Pengujian pemulihan backup belum tercatat",
+      "description": "Hasil pencadangan harian tersedia, tetapi laporan pengujian pemulihan bulan ini belum ditemukan. Saya meminta penjadwalan pengujian dan pencatatan hasil agar kesiapan pemulihan dapat diperiksa.",
+      "category": "operational",
+      "priority": "medium",
+      "status": "resolved",
+      "reporter": {
+        "id": "usr-andi",
+        "name": "Andi Pratama",
+        "department": "Teknologi Informasi"
+      },
+      "assignedTo": "usr-bima",
+      "createdAt": "2026-12-02T01:34:23.942Z",
+      "updatedAt": "2026-12-07T22:48:47.942Z",
+      "incidentDate": "2026-12-02",
+      "location": "Backup internal",
+      "dueDate": "2026-12-08",
+      "policyId": "pol-operations",
+      "attachments": [
+        {
+          "id": "seed-file-7",
+          "name": "hasil-uji-pemulihan.txt",
+          "type": "text/plain",
+          "size": 298,
+          "dataUrl": "data:text/plain;charset=utf-8,GRC%20HUB%20%E2%80%94%20BUKTI%20DEMO%0A%0ALaporan%3A%20GRC-2026-0008%0AJudul%3A%20Pengujian%20pemulihan%20backup%20belum%20tercatat%0A%0APengujian%20pemulihan%20berhasil%20dilakukan%20pada%20lingkungan%20uji.%20Hasil%20diverifikasi%20oleh%20tim%20IT%20Operations%20dan%20catatan%20pengujian%20dilampirkan.%0A%0AIni%20adalah%20contoh%20bukti%2C%20bukan%20hasil%20pemeriksaan%20sistem%20nyata.%0A"
+        }
+      ],
+      "resolution": "Pengujian pemulihan berhasil dilakukan pada lingkungan uji. Hasil diverifikasi oleh tim IT Operations dan catatan pengujian dilampirkan.",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-6516f2c8-31b6-4e29-a906-897a34b1e0b1",
+          "actor": "Andi Pratama",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0008 berhasil dikirim.",
+          "createdAt": "2026-12-02T01:34:23.942Z"
+        },
+        {
+          "id": "activity-6804fef9-9943-43d9-9885-8d49a5e39ef4",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-03T06:59:53.942Z"
+        },
+        {
+          "id": "activity-8eee41c8-e81b-4a32-ad0c-e91cb058ca9f",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Bima Santoso ditugaskan. Tenggat: 2026-12-08.",
+          "createdAt": "2026-12-04T02:36:53.942Z"
+        },
+        {
+          "id": "activity-2793e7ff-c304-4a51-93b2-881db4ba2236",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-05T08:02:23.942Z"
+        },
+        {
+          "id": "activity-ea998a46-34fb-4caf-b300-ffa98a4c49f2",
+          "actor": "Nadia Putri",
+          "action": "Laporan diselesaikan",
+          "detail": "Pengujian pemulihan berhasil dilakukan pada lingkungan uji. Hasil diverifikasi oleh tim IT Operations dan catatan pengujian dilampirkan.",
+          "createdAt": "2026-12-07T22:48:47.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0009",
+      "title": "Dokumen kerja masih menggunakan SOP versi lama",
+      "description": "Tim customer success masih menggunakan salinan prosedur eskalasi versi sebelumnya. Salinan terbaru sudah tersedia, tetapi tautan pada halaman onboarding belum diperbarui.",
+      "category": "compliance",
+      "priority": "low",
+      "status": "progress",
+      "reporter": {
+        "id": "usr-kevin",
+        "name": "Kevin Aditya",
+        "department": "Customer Success"
+      },
+      "assignedTo": "usr-nadia",
+      "createdAt": "2026-12-05T00:59:23.942Z",
+      "updatedAt": "2026-12-07T05:23:05.942Z",
+      "incidentDate": "2026-12-05",
+      "location": "Portal onboarding",
+      "dueDate": "2026-12-13",
+      "policyId": "pol-governance",
+      "attachments": [],
+      "resolution": "",
+      "comments": [
+        {
+          "id": "comment-692ca3c7-30f2-4311-b502-bae029f5b215",
+          "author": "Nadia Putri",
+          "role": "grc",
+          "body": "Laporan sudah diteruskan kepada PIC. Perkembangan berikutnya akan dicatat pada laporan ini.",
+          "internal": false,
+          "createdAt": "2026-12-07T05:23:05.942Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "activity-3a66f090-507d-434d-a9a3-5ac6db945cfb",
+          "actor": "Kevin Aditya",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0009 berhasil dikirim.",
+          "createdAt": "2026-12-05T00:59:23.942Z"
+        },
+        {
+          "id": "activity-a6b20216-8b6c-4ff2-ae85-6ebaebe9f59f",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-05T19:42:08.942Z"
+        },
+        {
+          "id": "activity-5203851e-9fa8-4cab-9571-d930c30e37d2",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Nadia Putri ditugaskan. Tenggat: 2026-12-13.",
+          "createdAt": "2026-12-06T08:10:38.942Z"
+        },
+        {
+          "id": "activity-55e9b9e9-aa39-46e0-8937-e591f5dccf65",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-07T02:53:23.942Z"
+        },
+        {
+          "id": "activity-3c6bfa7e-7054-4035-9521-d7aeaff1bdf2",
+          "actor": "Nadia Putri",
+          "action": "Komentar ditambahkan",
+          "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+          "createdAt": "2026-12-07T05:23:05.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0010",
+      "title": "Akun bersama digunakan untuk ekspor laporan",
+      "description": "Ditemukan penggunaan satu akun bersama untuk ekspor laporan oleh beberapa staf. Aktivitas pengguna sulit ditelusuri. Tim meminta pemeriksaan kebutuhan akses dan penggunaan akun individual.",
+      "category": "security",
+      "priority": "high",
+      "status": "progress",
+      "reporter": {
+        "id": "usr-maya",
+        "name": "Maya Sari",
+        "department": "Finance"
+      },
+      "assignedTo": "usr-raka",
+      "createdAt": "2026-12-05T00:24:23.942Z",
+      "updatedAt": "2026-12-07T05:02:47.942Z",
+      "incidentDate": "2026-12-05",
+      "location": "Aplikasi pelaporan finance",
+      "dueDate": "2026-12-08",
+      "policyId": "pol-access",
+      "attachments": [],
+      "resolution": "",
+      "comments": [
+        {
+          "id": "comment-816b80f5-9d15-4b72-9f7b-285db3e81567",
+          "author": "Nadia Putri",
+          "role": "grc",
+          "body": "Laporan sudah diteruskan kepada PIC. Perkembangan berikutnya akan dicatat pada laporan ini.",
+          "internal": false,
+          "createdAt": "2026-12-07T05:02:47.942Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "activity-a24194f7-7732-485d-a223-266622588b1b",
+          "actor": "Maya Sari",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0010 berhasil dikirim.",
+          "createdAt": "2026-12-05T00:24:23.942Z"
+        },
+        {
+          "id": "activity-fbf8b568-5059-47c8-affe-a069ab95575a",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-05T19:12:23.942Z"
+        },
+        {
+          "id": "activity-d6b4dc1a-1bda-46ab-9e86-fdedaaef114d",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-08.",
+          "createdAt": "2026-12-06T07:44:23.942Z"
+        },
+        {
+          "id": "activity-95150295-2607-43bd-bc0e-2eafbff59481",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-07T02:32:23.942Z"
+        },
+        {
+          "id": "activity-08e0df5c-416b-45fb-9fed-fb9112a6ec42",
+          "actor": "Nadia Putri",
+          "action": "Komentar ditambahkan",
+          "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+          "createdAt": "2026-12-07T05:02:47.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0011",
+      "title": "Akses anggota proyek selesai belum dicabut",
+      "description": "Akses workspace untuk seorang anggota proyek yang sudah selesai masih aktif. Saya telah mengirimkan daftar akses kepada pemilik sistem agar dapat ditinjau dan ditutup sesuai kebutuhan.",
+      "category": "security",
+      "priority": "medium",
+      "status": "closed",
+      "reporter": {
+        "id": "usr-andi",
+        "name": "Andi Pratama",
+        "department": "Teknologi Informasi"
+      },
+      "assignedTo": "usr-raka",
+      "createdAt": "2026-11-27T23:49:23.942Z",
+      "updatedAt": "2026-12-08T09:39:08.942Z",
+      "incidentDate": "2026-11-28",
+      "location": "Workspace proyek Atlas",
+      "dueDate": "2026-12-04",
+      "policyId": "pol-access",
+      "attachments": [
+        {
+          "id": "seed-file-10",
+          "name": "catatan-temuan.txt",
+          "type": "text/plain",
+          "size": 296,
+          "dataUrl": "data:text/plain;charset=utf-8,GRC%20HUB%20%E2%80%94%20BUKTI%20DEMO%0A%0ALaporan%3A%20GRC-2026-0011%0AJudul%3A%20Akses%20anggota%20proyek%20selesai%20belum%20dicabut%0A%0APemilik%20sistem%20mengonfirmasi%20akses%20proyek%20telah%20dicabut.%20Tim%20IT%20Security%20memeriksa%20kembali%20daftar%20anggota%20dan%20bukti%20pencabutan%20akses.%0A%0AIni%20adalah%20contoh%20bukti%2C%20bukan%20hasil%20pemeriksaan%20sistem%20nyata.%0A"
+        }
+      ],
+      "resolution": "Pemilik sistem mengonfirmasi akses proyek telah dicabut. Tim IT Security memeriksa kembali daftar anggota dan bukti pencabutan akses.",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-a1369a2a-05b2-4ba5-a49e-a8f5586b2992",
+          "actor": "Andi Pratama",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0011 berhasil dikirim.",
+          "createdAt": "2026-11-27T23:49:23.942Z"
+        },
+        {
+          "id": "activity-0a4a2cba-59f2-434c-b027-95194248294d",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-11-29T19:54:38.942Z"
+        },
+        {
+          "id": "activity-2dd359c0-1a83-497c-802f-2b0511c204c6",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-04.",
+          "createdAt": "2026-12-01T01:18:08.942Z"
+        },
+        {
+          "id": "activity-9ba6ceec-5e62-48fc-9919-723d67f3c5d2",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-02T21:23:23.942Z"
+        },
+        {
+          "id": "activity-b63cb2d4-9d26-4f00-bbca-bca5ec18e331",
+          "actor": "Nadia Putri",
+          "action": "Laporan diselesaikan",
+          "detail": "Pemilik sistem mengonfirmasi akses proyek telah dicabut. Tim IT Security memeriksa kembali daftar anggota dan bukti pencabutan akses.",
+          "createdAt": "2026-12-06T19:26:35.942Z"
+        },
+        {
+          "id": "activity-d09b0f99-996d-4709-8ade-654c59a88990",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditutup",
+          "detail": "Hasil tindak lanjut telah ditinjau dan laporan ditutup.",
+          "createdAt": "2026-12-08T09:39:08.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0012",
+      "title": "Bukti serah terima aset belum dilampirkan",
+      "description": "Formulir serah terima aset untuk karyawan baru belum memiliki lampiran bukti penerimaan. Data inventaris sudah tersedia dan HR perlu melengkapi dokumen penerimaan.",
+      "category": "compliance",
+      "priority": "low",
+      "status": "resolved",
+      "reporter": {
+        "id": "usr-lila",
+        "name": "Lila Prameswari",
+        "department": "Human Resources"
+      },
+      "assignedTo": "usr-sarah",
+      "createdAt": "2026-12-02T23:14:23.942Z",
+      "updatedAt": "2026-12-08T04:52:47.942Z",
+      "incidentDate": "2026-12-03",
+      "location": "Onboarding karyawan",
+      "dueDate": "2026-12-08",
+      "policyId": "pol-operations",
+      "attachments": [],
+      "resolution": "Bukti penerimaan aset telah dilengkapi dan dicocokkan dengan inventaris oleh HR. Penanggung jawab aset sudah tercatat.",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-d75d21c1-ffe3-48f4-a474-f7b897baff11",
+          "actor": "Lila Prameswari",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0012 berhasil dikirim.",
+          "createdAt": "2026-12-02T23:14:23.942Z"
+        },
+        {
+          "id": "activity-8f1a6a02-cf77-4a7f-80a9-e91a14ab02e8",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-04T01:24:53.942Z"
+        },
+        {
+          "id": "activity-4c3b8054-9faf-4d9f-b33d-74448055dba6",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Sarah Amelia ditugaskan. Tenggat: 2026-12-08.",
+          "createdAt": "2026-12-04T18:51:53.942Z"
+        },
+        {
+          "id": "activity-cf87d64c-ec09-485c-b38a-a9784e02c531",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-05T21:02:23.942Z"
+        },
+        {
+          "id": "activity-bed3ab49-60d4-498f-909b-4d7340d3ddea",
+          "actor": "Nadia Putri",
+          "action": "Laporan diselesaikan",
+          "detail": "Bukti penerimaan aset telah dilengkapi dan dicocokkan dengan inventaris oleh HR. Penanggung jawab aset sudah tercatat.",
+          "createdAt": "2026-12-08T04:52:47.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0013",
+      "title": "Akses vendor belum memakai autentikasi berlapis",
+      "description": "Pada peninjauan akun integrasi vendor, saya menemukan akses operator yang belum memakai autentikasi berlapis. Mohon evaluasi kontrol yang sesuai sebelum akses diperluas.",
+      "category": "security",
+      "priority": "high",
+      "status": "review",
+      "reporter": {
+        "id": "usr-andi",
+        "name": "Andi Pratama",
+        "department": "Teknologi Informasi"
+      },
+      "assignedTo": "usr-raka",
+      "createdAt": "2026-12-08T22:39:23.942Z",
+      "updatedAt": "2026-12-09T06:25:38.942Z",
+      "incidentDate": "2026-12-09",
+      "location": "Portal vendor",
+      "dueDate": "2026-12-12",
+      "policyId": "pol-access",
+      "attachments": [],
+      "resolution": "",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-be125e44-0335-407c-8de4-a3c2c2ad516f",
+          "actor": "Andi Pratama",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0013 berhasil dikirim.",
+          "createdAt": "2026-12-08T22:39:23.942Z"
+        },
+        {
+          "id": "activity-29020109-6dbe-48da-a09d-e62ee4f68028",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-09T03:19:08.942Z"
+        },
+        {
+          "id": "activity-3ec4bb12-df7e-486c-83dd-c2be6b1f2200",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-12.",
+          "createdAt": "2026-12-09T06:25:38.942Z"
+        }
+      ]
+    },
+    {
+      "id": "GRC-2026-0014",
+      "title": "Persetujuan perubahan jadwal belum terdokumentasi",
+      "description": "Perubahan jadwal pemeliharaan telah disampaikan melalui percakapan, tetapi persetujuan tertulisnya belum ditautkan ke catatan perubahan. Tim operasi sudah diminta melengkapi berkas.",
+      "category": "governance",
+      "priority": "low",
+      "status": "resolved",
+      "reporter": {
+        "id": "usr-fajar",
+        "name": "Fajar Rahman",
+        "department": "Procurement"
+      },
+      "assignedTo": "usr-nadia",
+      "createdAt": "2026-12-03T22:04:23.942Z",
+      "updatedAt": "2026-12-08T11:16:23.942Z",
+      "incidentDate": "2026-12-04",
+      "location": "Change request mingguan",
+      "dueDate": "2026-12-09",
+      "policyId": "pol-governance",
+      "attachments": [],
+      "resolution": "Persetujuan pemilik layanan telah ditautkan ke catatan perubahan. Jadwal pemeliharaan dan pihak yang menyetujui dapat diperiksa.",
+      "comments": [],
+      "activity": [
+        {
+          "id": "activity-4425bc68-b706-4fb8-be93-008d49c59ae0",
+          "actor": "Fajar Rahman",
+          "action": "Laporan dibuat",
+          "detail": "Laporan GRC-2026-0014 berhasil dikirim.",
+          "createdAt": "2026-12-03T22:04:23.942Z"
+        },
+        {
+          "id": "activity-84dfd623-88de-4ec1-9a16-33d8735c2b86",
+          "actor": "Nadia Putri",
+          "action": "Laporan ditinjau",
+          "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+          "createdAt": "2026-12-04T20:49:23.942Z"
+        },
+        {
+          "id": "activity-621ff07a-3938-4bfd-8cb5-3cd05aeae197",
+          "actor": "Nadia Putri",
+          "action": "PIC ditetapkan",
+          "detail": "Nadia Putri ditugaskan. Tenggat: 2026-12-09.",
+          "createdAt": "2026-12-05T11:59:23.942Z"
+        },
+        {
+          "id": "activity-d80f4ebd-7f12-4109-a60d-95a2998cdc16",
+          "actor": "Nadia Putri",
+          "action": "Tindak lanjut dimulai",
+          "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+          "createdAt": "2026-12-06T10:44:23.942Z"
+        },
+        {
+          "id": "activity-28f64d53-beb4-4a71-bf35-212cedc648ed",
+          "actor": "Nadia Putri",
+          "action": "Laporan diselesaikan",
+          "detail": "Persetujuan pemilik layanan telah ditautkan ke catatan perubahan. Jadwal pemeliharaan dan pihak yang menyetujui dapat diperiksa.",
+          "createdAt": "2026-12-08T11:16:23.942Z"
+        }
+      ]
+    }
+  ],
+  "acknowledgments": [
+    {
+      "policyId": "pol-access",
+      "version": "2.1",
+      "userId": "usr-andi",
+      "createdAt": "2026-12-04T06:14:23.942Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "audit-d611712f-a469-4b76-a2e8-8a63eda277d0",
+      "actor": "Andi Pratama",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0001 berhasil dikirim.",
+      "reportId": "GRC-2026-0001",
+      "createdAt": "2026-12-10T05:39:23.942Z"
+    },
+    {
+      "id": "audit-d8dde7fa-2178-4d52-a880-254cf22a4c98",
+      "actor": "Fajar Rahman",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0002 berhasil dikirim.",
+      "reportId": "GRC-2026-0002",
+      "createdAt": "2026-12-09T05:04:23.942Z"
+    },
+    {
+      "id": "audit-60809f0e-ee45-4894-86d3-bd52c7902bec",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0002",
+      "createdAt": "2026-12-09T08:46:23.942Z"
+    },
+    {
+      "id": "audit-5d298cef-081f-453f-ac18-f418b7b2bd8b",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Nadia Putri ditugaskan. Tenggat: 2026-12-13.",
+      "reportId": "GRC-2026-0002",
+      "createdAt": "2026-12-09T11:14:23.942Z"
+    },
+    {
+      "id": "audit-9ed35a44-37fa-4540-8399-e1484ac07fac",
+      "actor": "Andi Pratama",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0003 berhasil dikirim.",
+      "reportId": "GRC-2026-0003",
+      "createdAt": "2026-12-07T04:29:23.942Z"
+    },
+    {
+      "id": "audit-5a95dd0e-6b93-4d34-8d81-6de6b9574cae",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0003",
+      "createdAt": "2026-12-07T15:28:38.942Z"
+    },
+    {
+      "id": "audit-1feb630d-da6f-47cf-900a-2fc27b58cd4b",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-09.",
+      "reportId": "GRC-2026-0003",
+      "createdAt": "2026-12-07T22:48:08.942Z"
+    },
+    {
+      "id": "audit-279256cd-7d1c-4959-8aed-6b4816241f26",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0003",
+      "createdAt": "2026-12-08T09:47:23.942Z"
+    },
+    {
+      "id": "audit-91780e8f-9e15-4d1e-8a6b-ce138a2ee4d1",
+      "actor": "Nadia Putri",
+      "action": "Komentar ditambahkan",
+      "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+      "reportId": "GRC-2026-0003",
+      "createdAt": "2026-12-08T11:15:17.942Z"
+    },
+    {
+      "id": "audit-8734de13-6186-4651-9178-74d3804bc22e",
+      "actor": "Nadia Putri",
+      "action": "Catatan internal ditambahkan",
+      "detail": "Catatan khusus tim GRC dicatat.",
+      "reportId": "GRC-2026-0003",
+      "createdAt": "2026-12-09T00:26:23.942Z"
+    },
+    {
+      "id": "audit-c21bc2ff-8ba8-4224-bb30-3895c9af655f",
+      "actor": "Maya Sari",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0004 berhasil dikirim.",
+      "reportId": "GRC-2026-0004",
+      "createdAt": "2026-12-10T03:54:23.942Z"
+    },
+    {
+      "id": "audit-91cc0db5-c5c5-4a8c-9c2d-c7e5a9139193",
+      "actor": "Andi Pratama",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0005 berhasil dikirim.",
+      "reportId": "GRC-2026-0005",
+      "createdAt": "2026-12-06T03:19:23.942Z"
+    },
+    {
+      "id": "audit-1b7ff948-8fdb-4813-8f9a-715a0e5b27d0",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0005",
+      "createdAt": "2026-12-06T18:05:08.942Z"
+    },
+    {
+      "id": "audit-2b8ebba3-cdcf-4040-bb63-4e683c45d2a5",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Bima Santoso ditugaskan. Tenggat: 2026-12-12.",
+      "reportId": "GRC-2026-0005",
+      "createdAt": "2026-12-07T03:55:38.942Z"
+    },
+    {
+      "id": "audit-6a7d85ae-3093-4204-90e5-48434fea3860",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0005",
+      "createdAt": "2026-12-07T18:41:23.942Z"
+    },
+    {
+      "id": "audit-e373abc8-6b53-498d-9550-15e96b261c22",
+      "actor": "Nadia Putri",
+      "action": "Informasi tambahan diminta",
+      "detail": "Menunggu konfirmasi dari pelapor.",
+      "reportId": "GRC-2026-0005",
+      "createdAt": "2026-12-08T19:17:38.942Z"
+    },
+    {
+      "id": "audit-1ed36fe2-3ba2-41f8-bd6a-3641123b4306",
+      "actor": "Kevin Aditya",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0006 berhasil dikirim.",
+      "reportId": "GRC-2026-0006",
+      "createdAt": "2026-12-08T02:44:23.942Z"
+    },
+    {
+      "id": "audit-4e87bb31-93bb-49ae-9e72-27314b6111e2",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0006",
+      "createdAt": "2026-12-08T10:23:23.942Z"
+    },
+    {
+      "id": "audit-bdc9e495-b51a-4a0c-afca-c8069d3de84b",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Bima Santoso ditugaskan. Tenggat: 2026-12-11.",
+      "reportId": "GRC-2026-0006",
+      "createdAt": "2026-12-08T15:29:23.942Z"
+    },
+    {
+      "id": "audit-9d71b44a-a132-442b-8c42-4012cca93532",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0006",
+      "createdAt": "2026-12-08T23:08:23.942Z"
+    },
+    {
+      "id": "audit-e516ebbd-8ef0-4473-9cfe-8200bfd9fdd0",
+      "actor": "Nadia Putri",
+      "action": "Komentar ditambahkan",
+      "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+      "reportId": "GRC-2026-0006",
+      "createdAt": "2026-12-09T00:09:35.942Z"
+    },
+    {
+      "id": "audit-0e168edf-3cde-4090-91c4-634df506c8e6",
+      "actor": "Lila Prameswari",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0007 berhasil dikirim.",
+      "reportId": "GRC-2026-0007",
+      "createdAt": "2026-12-08T02:09:23.942Z"
+    },
+    {
+      "id": "audit-761d66eb-207a-48f1-a9d6-7bbda0cce240",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0007",
+      "createdAt": "2026-12-08T09:53:38.942Z"
+    },
+    {
+      "id": "audit-395475fc-069c-4c15-8898-c01cb7a9eaf4",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Sarah Amelia ditugaskan. Tenggat: 2026-12-15.",
+      "reportId": "GRC-2026-0007",
+      "createdAt": "2026-12-08T15:03:08.942Z"
+    },
+    {
+      "id": "audit-bbf37b05-ca7f-44fb-b08f-3175cbaf9513",
+      "actor": "Andi Pratama",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0008 berhasil dikirim.",
+      "reportId": "GRC-2026-0008",
+      "createdAt": "2026-12-02T01:34:23.942Z"
+    },
+    {
+      "id": "audit-e984c8ec-caa1-41cd-9a42-c829a0588a91",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0008",
+      "createdAt": "2026-12-03T06:59:53.942Z"
+    },
+    {
+      "id": "audit-c3567389-7311-4e7c-b439-ca5e4b821917",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Bima Santoso ditugaskan. Tenggat: 2026-12-08.",
+      "reportId": "GRC-2026-0008",
+      "createdAt": "2026-12-04T02:36:53.942Z"
+    },
+    {
+      "id": "audit-4cc4dd6a-3ed0-4a46-b834-49afbf25158b",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0008",
+      "createdAt": "2026-12-05T08:02:23.942Z"
+    },
+    {
+      "id": "audit-8f9e25d1-ba56-400f-b6eb-91db91d16f21",
+      "actor": "Nadia Putri",
+      "action": "Laporan diselesaikan",
+      "detail": "Pengujian pemulihan berhasil dilakukan pada lingkungan uji. Hasil diverifikasi oleh tim IT Operations dan catatan pengujian dilampirkan.",
+      "reportId": "GRC-2026-0008",
+      "createdAt": "2026-12-07T22:48:47.942Z"
+    },
+    {
+      "id": "audit-630ba4ef-eb87-4c7a-9e2e-d2ea1b8d188e",
+      "actor": "Kevin Aditya",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0009 berhasil dikirim.",
+      "reportId": "GRC-2026-0009",
+      "createdAt": "2026-12-05T00:59:23.942Z"
+    },
+    {
+      "id": "audit-b92081dd-f860-4e84-9433-a37defe45665",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0009",
+      "createdAt": "2026-12-05T19:42:08.942Z"
+    },
+    {
+      "id": "audit-1e040270-c52a-4266-8e5a-48ae946e5842",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Nadia Putri ditugaskan. Tenggat: 2026-12-13.",
+      "reportId": "GRC-2026-0009",
+      "createdAt": "2026-12-06T08:10:38.942Z"
+    },
+    {
+      "id": "audit-3615309c-8481-4537-9a1e-ab5175db20e0",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0009",
+      "createdAt": "2026-12-07T02:53:23.942Z"
+    },
+    {
+      "id": "audit-d4039fdc-b766-4619-ab5d-9557adbd7100",
+      "actor": "Nadia Putri",
+      "action": "Komentar ditambahkan",
+      "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+      "reportId": "GRC-2026-0009",
+      "createdAt": "2026-12-07T05:23:05.942Z"
+    },
+    {
+      "id": "audit-a442f77d-f8c2-46a9-955a-d670856ad5a2",
+      "actor": "Maya Sari",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0010 berhasil dikirim.",
+      "reportId": "GRC-2026-0010",
+      "createdAt": "2026-12-05T00:24:23.942Z"
+    },
+    {
+      "id": "audit-bdb59ee6-59fd-4316-a90f-9d7c60577d29",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0010",
+      "createdAt": "2026-12-05T19:12:23.942Z"
+    },
+    {
+      "id": "audit-571cf4f0-d259-4728-a498-2b7bc6f03daf",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-08.",
+      "reportId": "GRC-2026-0010",
+      "createdAt": "2026-12-06T07:44:23.942Z"
+    },
+    {
+      "id": "audit-015c45a3-d215-4cc7-8745-577971475fa2",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0010",
+      "createdAt": "2026-12-07T02:32:23.942Z"
+    },
+    {
+      "id": "audit-676da9ad-f1fa-4235-84a2-a489f366b651",
+      "actor": "Nadia Putri",
+      "action": "Komentar ditambahkan",
+      "detail": "Pesan baru ditambahkan pada percakapan laporan.",
+      "reportId": "GRC-2026-0010",
+      "createdAt": "2026-12-07T05:02:47.942Z"
+    },
+    {
+      "id": "audit-798ca82b-2e8a-4737-9128-03b7ff123952",
+      "actor": "Andi Pratama",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0011 berhasil dikirim.",
+      "reportId": "GRC-2026-0011",
+      "createdAt": "2026-11-27T23:49:23.942Z"
+    },
+    {
+      "id": "audit-d7e965bf-f4c2-4bc3-bd81-b234ca713bd0",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0011",
+      "createdAt": "2026-11-29T19:54:38.942Z"
+    },
+    {
+      "id": "audit-903e5c32-db82-4468-8e38-aa39ff8de43d",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-04.",
+      "reportId": "GRC-2026-0011",
+      "createdAt": "2026-12-01T01:18:08.942Z"
+    },
+    {
+      "id": "audit-f5d3c577-d546-4d3b-bc79-4fe25fb11407",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0011",
+      "createdAt": "2026-12-02T21:23:23.942Z"
+    },
+    {
+      "id": "audit-00accdac-49f0-41d6-ac0e-f1c57468b001",
+      "actor": "Nadia Putri",
+      "action": "Laporan diselesaikan",
+      "detail": "Pemilik sistem mengonfirmasi akses proyek telah dicabut. Tim IT Security memeriksa kembali daftar anggota dan bukti pencabutan akses.",
+      "reportId": "GRC-2026-0011",
+      "createdAt": "2026-12-06T19:26:35.942Z"
+    },
+    {
+      "id": "audit-77a632b5-811b-4f32-92fe-8bc4b661f92c",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditutup",
+      "detail": "Hasil tindak lanjut telah ditinjau dan laporan ditutup.",
+      "reportId": "GRC-2026-0011",
+      "createdAt": "2026-12-08T09:39:08.942Z"
+    },
+    {
+      "id": "audit-9e2ff3dc-ff5a-4ccc-bc4c-b84c0612295d",
+      "actor": "Lila Prameswari",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0012 berhasil dikirim.",
+      "reportId": "GRC-2026-0012",
+      "createdAt": "2026-12-02T23:14:23.942Z"
+    },
+    {
+      "id": "audit-86ea6410-5342-4d00-ac15-7ae60b286b78",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0012",
+      "createdAt": "2026-12-04T01:24:53.942Z"
+    },
+    {
+      "id": "audit-7c53dfdd-7491-49f2-b7ed-507e98045cd4",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Sarah Amelia ditugaskan. Tenggat: 2026-12-08.",
+      "reportId": "GRC-2026-0012",
+      "createdAt": "2026-12-04T18:51:53.942Z"
+    },
+    {
+      "id": "audit-e648e4c6-6d75-4d70-b323-3f4dc75c0f07",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0012",
+      "createdAt": "2026-12-05T21:02:23.942Z"
+    },
+    {
+      "id": "audit-9ffaa5cb-e19c-4ff6-9254-6e64b89034ae",
+      "actor": "Nadia Putri",
+      "action": "Laporan diselesaikan",
+      "detail": "Bukti penerimaan aset telah dilengkapi dan dicocokkan dengan inventaris oleh HR. Penanggung jawab aset sudah tercatat.",
+      "reportId": "GRC-2026-0012",
+      "createdAt": "2026-12-08T04:52:47.942Z"
+    },
+    {
+      "id": "audit-812d133d-e4eb-4ea1-896c-3ea2e5641f83",
+      "actor": "Andi Pratama",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0013 berhasil dikirim.",
+      "reportId": "GRC-2026-0013",
+      "createdAt": "2026-12-08T22:39:23.942Z"
+    },
+    {
+      "id": "audit-73eb6219-f405-49a3-b657-17ef96888076",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0013",
+      "createdAt": "2026-12-09T03:19:08.942Z"
+    },
+    {
+      "id": "audit-6ad57c08-131e-427d-8a36-4d3fff6f92ba",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Raka Wijaya ditugaskan. Tenggat: 2026-12-12.",
+      "reportId": "GRC-2026-0013",
+      "createdAt": "2026-12-09T06:25:38.942Z"
+    },
+    {
+      "id": "audit-46a4ead4-f5da-4acd-9a3c-6332e6eaf8f4",
+      "actor": "Fajar Rahman",
+      "action": "Laporan dibuat",
+      "detail": "Laporan GRC-2026-0014 berhasil dikirim.",
+      "reportId": "GRC-2026-0014",
+      "createdAt": "2026-12-03T22:04:23.942Z"
+    },
+    {
+      "id": "audit-9f1c88ca-d291-4610-b080-0c2465322620",
+      "actor": "Nadia Putri",
+      "action": "Laporan ditinjau",
+      "detail": "Kategori dan prioritas sedang diperiksa oleh tim GRC.",
+      "reportId": "GRC-2026-0014",
+      "createdAt": "2026-12-04T20:49:23.942Z"
+    },
+    {
+      "id": "audit-af9a2f68-1ae4-48b1-8f1b-bcea687d7360",
+      "actor": "Nadia Putri",
+      "action": "PIC ditetapkan",
+      "detail": "Nadia Putri ditugaskan. Tenggat: 2026-12-09.",
+      "reportId": "GRC-2026-0014",
+      "createdAt": "2026-12-05T11:59:23.942Z"
+    },
+    {
+      "id": "audit-af2e7e74-b74c-4aaa-b5ea-d1acd8b7456b",
+      "actor": "Nadia Putri",
+      "action": "Tindak lanjut dimulai",
+      "detail": "PIC menyiapkan pemeriksaan dan tindakan perbaikan.",
+      "reportId": "GRC-2026-0014",
+      "createdAt": "2026-12-06T10:44:23.942Z"
+    },
+    {
+      "id": "audit-4e152175-a95a-4508-825d-cb4f17166e78",
+      "actor": "Nadia Putri",
+      "action": "Laporan diselesaikan",
+      "detail": "Persetujuan pemilik layanan telah ditautkan ke catatan perubahan. Jadwal pemeliharaan dan pihak yang menyetujui dapat diperiksa.",
+      "reportId": "GRC-2026-0014",
+      "createdAt": "2026-12-08T11:16:23.942Z"
+    },
+    {
+      "id": "audit-b62d4bf5-8b2a-4b1e-9667-13594a8e67a1",
+      "actor": "Andi Pratama",
+      "action": "Kebijakan dibaca",
+      "detail": "Kebijakan Kontrol Akses v2.1 — acknowledgment dicatat.",
+      "reportId": "",
+      "createdAt": "2026-12-04T06:14:23.942Z"
+    }
+  ],
+  "policies": [
+    {
+      "id": "pol-access",
+      "title": "Kebijakan Kontrol Akses",
+      "code": "SEC-001",
+      "version": "2.1",
+      "category": "security",
+      "updatedAt": "2026-11-18",
+      "summary": "Akses kerja diberikan sesuai kebutuhan, disetujui pemilik sistem, dan ditinjau secara berkala.",
+      "risk": "Akses berlebih atau akun tidak aktif dapat membuka data kepada pihak yang tidak berwenang.",
+      "control": "Persetujuan pemilik sistem, autentikasi berlapis, dan peninjauan akses berkala.",
+      "sections": [
+        {
+          "heading": "Tujuan dan ruang lingkup",
+          "body": "Dokumen contoh ini berlaku untuk akun karyawan dan mitra pada sistem perusahaan. Pemilik sistem memastikan hak akses sesuai kebutuhan pekerjaan."
+        },
+        {
+          "heading": "Permintaan dan persetujuan akses",
+          "body": "Ajukan akses melalui kanal yang disepakati dan cantumkan tujuan, sistem, tingkat akses, serta durasinya. Pemilik sistem menyetujui permintaan sebelum tim IT mengaktifkan akses."
+        },
+        {
+          "heading": "Penggunaan dan peninjauan",
+          "body": "Gunakan akun pribadi perusahaan dan autentikasi berlapis bila tersedia. Jangan membagikan kredensial. Pemilik sistem meninjau akses secara berkala dan ketika tugas karyawan berubah."
+        },
+        {
+          "heading": "Pelaporan dan tindak lanjut",
+          "body": "Laporkan akses yang tidak semestinya, akun bersama, atau akun mantan karyawan yang masih aktif. Tim terkait memeriksa laporan dan menyimpan bukti tindak lanjut."
+        }
+      ]
+    },
+    {
+      "id": "pol-data",
+      "title": "Penanganan & Perlindungan Data",
+      "code": "SEC-002",
+      "version": "1.3",
+      "category": "security",
+      "updatedAt": "2026-11-23",
+      "summary": "Panduan menyimpan, membagikan, dan melaporkan potensi paparan informasi perusahaan.",
+      "risk": "Data internal dapat terbuka karena tautan publik, salah kirim, atau penyimpanan tanpa pembatasan akses.",
+      "control": "Klasifikasi informasi, pembatasan penerima, dan penanganan laporan paparan data.",
+      "sections": [
+        {
+          "heading": "Klasifikasi informasi",
+          "body": "Tentukan apakah informasi bersifat publik, internal, atau terbatas sebelum menyimpan dan membagikannya. Jika ragu, hubungi pemilik data."
+        },
+        {
+          "heading": "Membagikan dokumen",
+          "body": "Gunakan sarana penyimpanan yang disetujui perusahaan. Periksa penerima dan hak akses tautan. Dokumen internal atau terbatas tidak dibagikan melalui tautan publik."
+        },
+        {
+          "heading": "Ketika menemukan paparan",
+          "body": "Catat lokasi dan waktu temuan tanpa menyebarkan kembali data yang terdampak. Kirim laporan kepada tim terkait dan ikuti instruksi penanganan."
+        },
+        {
+          "heading": "Bukti laporan",
+          "body": "Sertakan bukti secukupnya untuk investigasi. Hindari memasukkan kata sandi, token, atau salinan data pribadi yang tidak diperlukan dalam laporan."
+        }
+      ]
+    },
+    {
+      "id": "pol-operations",
+      "title": "Prosedur Keandalan Operasional",
+      "code": "OPS-003",
+      "version": "1.0",
+      "category": "operational",
+      "updatedAt": "2026-11-12",
+      "summary": "Gangguan, kegagalan pencadangan, dan perubahan layanan dicatat agar tindak lanjutnya dapat diperiksa.",
+      "risk": "Gangguan berulang atau pencadangan yang gagal dapat menghambat layanan dan pemulihan data.",
+      "control": "Pencatatan gangguan, penugasan PIC, pengujian pemulihan, dan verifikasi penyelesaian.",
+      "sections": [
+        {
+          "heading": "Pencatatan gangguan",
+          "body": "Laporkan layanan yang terdampak, waktu mulai, gejala, dan dampaknya terhadap pekerjaan. Sertakan langkah pemeriksaan yang sudah dilakukan."
+        },
+        {
+          "heading": "Penugasan tindak lanjut",
+          "body": "Penanggung jawab mencatat rencana tindakan, tenggat, dan perkembangan penanganan. Perubahan tenggat perlu disertai alasan yang dapat ditinjau."
+        },
+        {
+          "heading": "Verifikasi perbaikan",
+          "body": "Periksa kembali layanan setelah tindakan perbaikan. Untuk pencadangan, lakukan pengujian pemulihan pada lingkungan yang sesuai sebelum menyatakan masalah selesai."
+        },
+        {
+          "heading": "Penutupan",
+          "body": "Catat tindakan dan hasil verifikasi sebagai ringkasan penyelesaian. Tim peninjau dapat meminta informasi tambahan atau membuka kembali laporan jika masalah berulang."
+        }
+      ]
+    },
+    {
+      "id": "pol-governance",
+      "title": "Etika & Persetujuan Bisnis",
+      "code": "GOV-004",
+      "version": "2.0",
+      "category": "governance",
+      "updatedAt": "2026-11-29",
+      "summary": "Keputusan bisnis memiliki penanggung jawab, jejak persetujuan, dan pengungkapan konflik kepentingan.",
+      "risk": "Keputusan tanpa persetujuan atau konflik kepentingan yang tidak diungkap dapat merugikan perusahaan.",
+      "control": "Pemisahan peran, bukti persetujuan, dan peninjauan konflik kepentingan.",
+      "sections": [
+        {
+          "heading": "Keputusan yang dapat dipertanggungjawabkan",
+          "body": "Catat dasar keputusan dan pihak yang berwenang menyetujuinya. Pemohon tidak menyetujui permohonannya sendiri untuk proses yang memerlukan pemisahan peran."
+        },
+        {
+          "heading": "Pengadaan dan pihak ketiga",
+          "body": "Dokumentasikan evaluasi vendor dan persetujuan sebelum komitmen dibuat. Tim pengadaan menindaklanjuti dokumen penilaian yang belum lengkap."
+        },
+        {
+          "heading": "Konflik kepentingan",
+          "body": "Ungkapkan hubungan pribadi atau kepentingan lain yang dapat memengaruhi keputusan. Penanggung jawab menentukan langkah penanganan yang sesuai."
+        },
+        {
+          "heading": "Pelaporan kekhawatiran",
+          "body": "Sampaikan fakta, waktu, serta dokumen pendukung yang relevan tanpa membuat kesimpulan yang belum terverifikasi. Laporan ditinjau oleh tim yang ditugaskan."
+        }
+      ]
+    }
+  ],
+  "assignees": [
+    {
+      "id": "usr-nadia",
+      "name": "Nadia Putri",
+      "department": "Risk & Compliance"
+    },
+    {
+      "id": "usr-raka",
+      "name": "Raka Wijaya",
+      "department": "IT Security"
+    },
+    {
+      "id": "usr-bima",
+      "name": "Bima Santoso",
+      "department": "IT Operations"
+    },
+    {
+      "id": "usr-sarah",
+      "name": "Sarah Amelia",
+      "department": "Human Resources"
+    },
+    {
+      "id": "usr-dewi",
+      "name": "Dewi Lestari",
+      "department": "Procurement"
+    }
+  ],
+  "users": {
+    "employee": {
+      "id": "usr-andi",
+      "name": "Andi Pratama",
+      "initials": "AP",
+      "department": "Teknologi Informasi"
+    },
+    "grc": {
+      "id": "usr-nadia",
+      "name": "Nadia Putri",
+      "initials": "NP",
+      "department": "Risk & Compliance"
+    }
+  }
+}

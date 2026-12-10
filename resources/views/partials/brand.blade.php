@@ -1,0 +1,1 @@
+<a class="brand" href="{{ auth()->check() ? route('dashboard') : route('login') }}" aria-label="GRC Hub, beranda"><span class="brand-mark"><x-icon name="shield" /></span><span><span class="brand-name">grc<span class="brand-accent">hub</span><span class="brand-period">.</span></span><span class="brand-caption">Reporting workspace</span></span></a>
