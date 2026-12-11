@@ -1,0 +1,31 @@
+GRC Hub - GitHub source startup fix
+
+Extract this patch over the existing project root, next to setup.php and artisan.
+It replaces only start-windows.bat and restores the original portable PHP config.
+It does not replace application code, .env, database files, or report attachments.
+
+Run in PowerShell: .\start-windows.bat
+Open http://127.0.0.1:8000 after startup succeeds.
+First startup needs internet for portable PHP, Composer, and locked dependencies.
+The launcher preserves the original PHP download and SHA-256 verification. If
+vendor/autoload.php is missing, it also downloads Composer 2.11.4 from getcomposer.org,
+verifies the publisher's SHA-256 checksum, and lets setup.php install dependencies.
+Subsequent runs reuse the installed runtime and vendor directory.
+
+For GitHub: keep runtime/php/php.ini and runtime/php/runtime-manifest.json tracked.
+Remove any /runtime/ or /runtime/php/ ignore rule that would exclude them.
+Keep the existing secret/database/dependency/attachment ignore rules. Add:
+
+/composer.phar
+/runtime/composer-home/
+/runtime/composer-cache/
+/runtime/composer-*.tmp
+/runtime/php-download-*.zip
+/runtime/php-stage-*/
+
+Ignore php.exe, not its configuration directory. Commit the launcher and config,
+then push. Do not commit .env, database/database.sqlite, vendor, or real reports.
+
+Validation: checked against original Windows ZIP, reviewed batch flow and labels.
+Native Windows execution and first-time Composer network installation have not
+been tested in this environment. If startup fails, capture the exact error.

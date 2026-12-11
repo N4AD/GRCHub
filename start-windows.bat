@@ -9,7 +9,8 @@ if not "%ERRORLEVEL%"=="0" goto project_folder_failed
 
 if not exist "%GRC_PROJECT_DIR%setup.php" goto incomplete_project
 if not exist "%GRC_PROJECT_DIR%artisan" goto incomplete_project
-if not exist "%GRC_PROJECT_DIR%vendor\autoload.php" goto incomplete_project
+if not exist "%GRC_PROJECT_DIR%composer.json" goto incomplete_project
+if not exist "%GRC_PROJECT_DIR%composer.lock" goto incomplete_project
 
 set "GRC_PHP_DIR=%GRC_PROJECT_DIR%runtime\php"
 if not exist "%GRC_PHP_DIR%\php.ini" goto missing_config
@@ -47,6 +48,21 @@ rem Compare with zero: Windows loader errors can have negative exit codes.
 set "GRC_EXIT_CODE=%ERRORLEVEL%"
 if not "%GRC_EXIT_CODE%"=="0" goto runtime_failed
 
+rem A GitHub source download has no vendor directory. Bootstrap Composer locally.
+if exist "%GRC_PROJECT_DIR%vendor\autoload.php" goto start_app
+set "COMPOSER_HOME=%GRC_PROJECT_DIR%runtime\composer-home"
+set "COMPOSER_CACHE_DIR=%GRC_PROJECT_DIR%runtime\composer-cache"
+if exist "%GRC_PROJECT_DIR%composer.phar" goto start_app
+if not exist "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" goto missing_powershell
+echo.
+echo First start from source: downloading verified Composer 2.11.4.
+echo Setup will install the dependencies from composer.lock into vendor/.
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -NonInteractive -Command "$ErrorActionPreference='Stop'; $ProgressPreference='SilentlyContinue'; $target=Join-Path $env:GRC_PROJECT_DIR 'composer.phar'; $temp=Join-Path $env:GRC_PROJECT_DIR ('runtime\composer-'+[Guid]::NewGuid().ToString('N')+'.tmp'); $result=0; try { [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -UseBasicParsing -Uri 'https://getcomposer.org/download/2.11.4/composer.phar' -OutFile $temp -TimeoutSec 180; if ((Get-FileHash -LiteralPath $temp -Algorithm SHA256).Hash -ne '564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de') { throw 'Composer checksum mismatch. The download was rejected.' }; Move-Item -LiteralPath $temp -Destination $target; Write-Host 'Composer verified and saved in the project folder.' } catch { [Console]::Error.WriteLine($_.Exception.Message); $result=1 } finally { if (Test-Path -LiteralPath $temp) { Remove-Item -LiteralPath $temp -Force -ErrorAction SilentlyContinue } }; exit $result"
+set "GRC_EXIT_CODE=%ERRORLEVEL%"
+if not "%GRC_EXIT_CODE%"=="0" goto composer_failed
+if not exist "%GRC_PROJECT_DIR%composer.phar" goto composer_failed
+
+:start_app
 echo.
 echo Starting GRC Hub with the PHP runtime in this folder...
 echo Leave this window open while using the app. Press Ctrl+C to stop.
@@ -69,9 +85,16 @@ goto pause_and_exit
 
 :incomplete_project
 echo The project files are incomplete in this folder.
-echo Extract the whole ZIP first, then run start-windows.bat from the
-echo same folder as setup.php, artisan, and the vendor folder.
+echo Extract the whole GitHub source ZIP or portable package first.
+echo This launcher requires setup.php, artisan, composer.json, and composer.lock.
 echo Do not run this launcher directly from inside the ZIP.
+set "GRC_EXIT_CODE=1"
+goto pause_and_exit
+
+:composer_failed
+echo.
+echo Composer download failed. Check the message above and your internet connection.
+echo Alternatively use the original complete Windows ZIP, which includes vendor/.
 set "GRC_EXIT_CODE=1"
 goto pause_and_exit
 
@@ -98,7 +121,7 @@ goto pause_and_exit
 
 :missing_config
 echo The portable PHP configuration is missing: runtime\php\php.ini
-echo Extract the complete Windows portable ZIP again into a new folder.
+echo Restore runtime/php/php.ini from the source repository or original Windows ZIP.
 set "GRC_EXIT_CODE=1"
 goto pause_and_exit
 
