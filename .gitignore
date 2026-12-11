@@ -26,8 +26,6 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /runtime/php/php.exe
-/runtime/php-download.zip
-/runtime/php-download-stage/
 /runtime/php-check.log
 /runtime/tmp/*
 !/runtime/tmp/.gitignore
