@@ -30,8 +30,18 @@ Thumbs.db
 /runtime/tmp/*
 !/runtime/tmp/.gitignore
 
-# Portable PHP runtime
-/runtime/php/
+# Portable PHP runtime (keep php.ini and runtime-manifest.json tracked)
+/runtime/php-download.zip
+/runtime/php-download-stage/
+/runtime/php-download-*.zip
+/runtime/php-stage-*/
+
+# Local Composer files
+/composer.phar
+/runtime/composer.phar
+/runtime/composer-home/
+/runtime/composer-cache/
+/runtime/composer-*.tmp
 
 # Local SQLite database
 /database/*.sqlite

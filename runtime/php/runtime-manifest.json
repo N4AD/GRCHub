@@ -1,0 +1,67 @@
+{
+  "publisher": "StaticPHP",
+  "php_version": "8.4.28",
+  "platform": "windows-x64",
+  "combination": "spc-max",
+  "install_method": "Downloaded and checksum-verified by start-windows.bat on first launch; retained in this folder.",
+  "documentation_url": "https://static-php.dev/en/guide/prebuilt-binaries.html",
+  "publisher_metadata_url": "https://dl.static-php.dev/v3/php-bin/spc-max/version_84.json",
+  "archive_url": "https://dl.static-php.dev/v3/php-bin/spc-max/php-8.4.28-cli-win.zip",
+  "archive_sha256": "5c081e7fc45c5f882c975687dc6ff6a9c3040b479d412d82db7cf91e2047c090",
+  "archive_size_bytes": 9822622,
+  "executable_sha256": "c79074bd5f6fdd4ba071bf7c356b1353fe19f1613c8e3941ee39c49d528ab740",
+  "executable_size_bytes": 10043392,
+  "required_extensions_in_publisher_build": [
+    "ctype",
+    "curl",
+    "dom",
+    "fileinfo",
+    "filter",
+    "mbstring",
+    "openssl",
+    "pdo",
+    "pdo_sqlite",
+    "session",
+    "tokenizer",
+    "xml"
+  ],
+  "validation": {
+    "archive_checksum_matches_publisher": true,
+    "pe_architecture": "AMD64",
+    "pe_version": "8.4.28",
+    "native_windows_execution_performed": false
+  },
+  "publisher_metadata_snapshot": {
+    "schema-version": 1,
+    "combination": "spc-max",
+    "minor": "8.4",
+    "php-version": "8.4.28",
+    "updated-at": "2026-12-06T09:47:08Z",
+    "revision": 0,
+    "revision-label": null,
+    "revisions": [
+      0,
+      1
+    ],
+    "spc-version": "StaticPHP 3.0.0-alpha1",
+    "spc-ref": "v3@c8eb445",
+    "built-at": "2026-11-22T10:11:19Z",
+    "build-command": "bin/spc build --build-cli --build-micro \"amqp,apcu,bcmath,bz2,calendar,ctype,curl,dba,dom,ds,exif,ffi,fileinfo,filter,ftp,gd,iconv,igbinary,libxml,mbregex,mbstring,mysqli,mysqlnd,opcache,openssl,pdo,pdo_mysql,pdo_sqlite,pdo_sqlsrv,phar,rar,redis,session,shmop,simdjson,simplexml,soap,sockets,sqlite3,sqlsrv,ssh2,sysvshm,tokenizer,xml,xmlreader,xmlwriter,yac,yaml,zip,zlib\" --debug --with-upx-pack --dl-with-php=\"8.4.28\" --dl-retry=5",
+    "artifacts": {
+      "win": {
+        "revision": 0,
+        "spc-target": null,
+        "cli": {
+          "file": "php-8.4.28-cli-win.zip",
+          "size": 9822622,
+          "sha256": "5c081e7fc45c5f882c975687dc6ff6a9c3040b479d412d82db7cf91e2047c090"
+        },
+        "micro": {
+          "file": "php-8.4.28-micro-win.zip",
+          "size": 9803844,
+          "sha256": "5523d5c74b6a91350885be85cccc2243bce5352a02ca5b4bc462e02fb48d4d15"
+        }
+      }
+    }
+  }
+}
